@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Damla &amp; Eyüp Wedding</title>
+<meta name="claude:search" content="Sayfaları çevrilen dijital düğün davetiyesi. Yeşil çiçekli kapağı, davet ve aile sayfası, düğün saati, yol tarifi, ikramlar ve katılım formu vardır. Digital wedding invitation booklet with turning pages.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#8d853c">
+<meta name="robots" content="noindex">
+<link rel="icon" href="papatya.webp">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Damla &amp; Eyüp Wedding">
+<meta property="og:description" content="22 Mayıs 2027 Cumartesi, saat 19.00. Davetiyemizi açmak için dokunun.">
+<meta property="og:url" content="https://e-yupp.github.io/damla-eyup-wedding/">
+<meta property="og:image" content="https://e-yupp.github.io/damla-eyup-wedding/onizleme.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Davetiye;src:url(davetiye.woff2)}
+@font-face{font-family:El;src:url(el-latin.woff2);unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:El;src:url(el-latin-ext.woff2);unicode-range:U+0100-0130,U+0132-02BA}
+@font-face{font-family:Jost;font-weight:500;src:url(jost-latin.woff2);unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:Jost;font-weight:500;src:url(jost-latin-ext.woff2);unicode-range:U+0100-0130,U+0132-02BA}
+:root{color-scheme:light;--zemin:#60623f;--acik:#8d853c;--dal:#a3a245;--krem:#fbf6e3;--koyu:#23240f;--u:3.7px}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden}
+body{background:var(--acik) url(doku.webp);background-size:360px;color:var(--koyu);font:500 16px/1.5 Jost,"Avenir Next",sans-serif;display:grid;grid-template-rows:minmax(0,1fr) auto;touch-action:pan-y pinch-zoom;-webkit-text-size-adjust:none}
+#masa{display:grid;place-items:center;padding:14px 0 0}
+#masa>div{filter:drop-shadow(0 14px 18px rgb(35 36 15/.38))}
+/* sayfa ölçüsü: 100u × 140u */
+.s{background:var(--zemin);color:var(--krem);overflow:hidden;font-size:calc(var(--u)*3.9);line-height:1.5;text-align:center}
+.s>i,.s>img.cicek{position:absolute;inset:0;pointer-events:none}
+.s>i{background:url(doku.webp);background-size:360px}
+.s>img.cicek{width:100%;height:100%;object-fit:cover}
+.s>*{position:absolute}
+.y{left:0;right:0}
+h1,h2,.ad,b.d{font-family:Davetiye,Georgia,serif;font-weight:400;line-height:1.16;letter-spacing:.015em}
+em{font-family:El,"Snell Roundhand",cursive;font-style:normal;letter-spacing:0;line-height:1.1}
+.k{letter-spacing:.09em;text-transform:uppercase}
+.c{border:solid var(--dal);border-width:max(1px,calc(var(--u)*.4)) 0}
+/* kapak */
+.kapak h1{top:calc(var(--u)*5.2);font-size:calc(var(--u)*8);white-space:nowrap}
+.kapak h1 em{font-size:.95em;margin:0 .22em 0 .06em}
+.kapak .cicek{transform:translateY(calc(var(--u)*9.6))}
+.kapak .cift{left:calc(var(--u)*9.5);top:calc(var(--u)*19.5);width:calc(var(--u)*81);filter:drop-shadow(0 calc(var(--u)*.7) calc(var(--u)*.7) rgb(20 21 8/.45))}
+.kapak .kalp{left:calc(var(--u)*27.5);top:calc(var(--u)*20);width:calc(var(--u)*5.8)}
+.kapak .gulen{left:calc(var(--u)*41);top:calc(var(--u)*22.5);width:calc(var(--u)*9.5)}
+.kapak .ad{top:calc(var(--u)*99);font-size:calc(var(--u)*9.4)}
+.kapak .d{top:calc(var(--u)*110.6);font-size:calc(var(--u)*5.6);letter-spacing:.06em}
+.kapak .yuzuk{left:calc(var(--u)*46.2);top:calc(var(--u)*117.4);width:calc(var(--u)*7.4)}
+/* davet */
+.davet .cicek{transform:translateY(calc(var(--u)*-2.4));clip-path:inset(0 0 40% 0)}
+.davet .ust{top:calc(var(--u)*24.6);font-size:calc(var(--u)*8.4)}
+.davet h2{top:calc(var(--u)*37.4);font-size:calc(var(--u)*8.9)}
+.davet p.soz{top:calc(var(--u)*51.6);left:11%;right:11%;font-size:calc(var(--u)*4.1);line-height:1.45;text-wrap:balance}
+.aile{top:calc(var(--u)*73);left:7%;right:5%;display:grid;grid-template-columns:38fr 50fr;gap:0}
+.aile div+div{border-left:max(1px,calc(var(--u)*.4)) solid var(--dal)}
+.aile b{display:block;font:400 calc(var(--u)*4.9)/1.28 Davetiye,Georgia,serif;letter-spacing:.02em}
+.aile .k{display:block;font-size:calc(var(--u)*3.5);margin-top:calc(var(--u)*.6)}
+.bilgi{top:calc(var(--u)*95.6);left:13%;right:13%;display:grid;grid-template-columns:1fr auto;align-items:center;padding:calc(var(--u)*2.6) 0;text-align:right}
+.bilgi p{font-size:calc(var(--u)*4.1);line-height:1.42;padding-right:calc(var(--u)*3.4);white-space:nowrap}
+.bilgi b.d{font-size:calc(var(--u)*9);line-height:.98;padding-left:calc(var(--u)*3.4);border-left:max(1px,calc(var(--u)*.4)) solid var(--dal)}
+/* satırın tamamı bağlantı; içindekiler tıklamayı üstlenmesin ki kitap onu sayfa çevirme sanmasın */
+.yol{top:calc(var(--u)*119);left:0;right:0;bottom:0;padding:calc(var(--u)*2.5) 13% 0;display:flex;align-items:flex-start;justify-content:space-between;text-align:left;color:inherit;text-decoration:none;font-size:calc(var(--u)*3.55);line-height:1.5;-webkit-tap-highlight-color:transparent}
+.yol *,.katil *{pointer-events:none}
+.yol span:first-child{align-self:flex-start;padding-top:calc((max(44px,var(--u)*9.6) - var(--u)*10.65)/2)}
+.dugme{background:var(--krem);color:#3a3b1e;white-space:nowrap;font-size:calc(var(--u)*3.7);padding:0 calc(var(--u)*3.8);border-radius:99px;line-height:max(44px,calc(var(--u)*9.6))}
+.yol:hover .dugme,.yol:active .dugme,.katil:hover .dugme,.katil:active .dugme{background:#fff}
+.yol:focus-visible{outline-offset:-4px}
+/* ikram */
+.ikram h2{top:calc(var(--u)*23);font-size:calc(var(--u)*8.8)}
+.ikram .liste{top:calc(var(--u)*33.8);left:20%;right:20%;font-size:calc(var(--u)*3.85)}
+.liste em{display:block;white-space:nowrap;font-size:calc(var(--u)*6);margin-bottom:calc(var(--u)*1.8)}
+.liste p{line-height:1.42;text-wrap:balance}
+.liste p+p{margin-top:calc(var(--u)*2.4);padding-top:calc(var(--u)*2.4);background:linear-gradient(var(--dal),var(--dal)) top center/calc(var(--u)*9) max(1px,calc(var(--u)*.4)) no-repeat}
+/* son */
+.son .cicek{transform:translateY(calc(var(--u)*4))}
+.son em{top:calc(var(--u)*29);left:16%;right:6%;font-size:calc(var(--u)*9);line-height:1.3}
+.son .ad{top:calc(var(--u)*56);left:10%;font-size:calc(var(--u)*9.4)}
+.son .d{top:calc(var(--u)*67.6);left:10%;font-size:calc(var(--u)*5.6);letter-spacing:.06em}
+.katil{top:calc(var(--u)*78.5);left:26%;right:16%;display:grid;justify-items:center;gap:calc(var(--u)*1.6);color:inherit;text-decoration:none;font-size:calc(var(--u)*4.1);line-height:1.4;-webkit-tap-highlight-color:transparent}
+nav{display:flex;align-items:center;justify-content:center;gap:10px;padding:8px 12px max(10px,env(safe-area-inset-bottom))}
+nav button{width:48px;height:48px;border:0;border-radius:50%;background:none;color:var(--koyu);cursor:pointer;display:grid;place-items:center}
+nav button:disabled{opacity:.25;cursor:default}
+nav svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav output{min-width:164px;text-align:center;font-size:16px}
+:focus-visible{outline:3px solid var(--koyu);outline-offset:2px}
+.s :focus-visible{outline-color:var(--krem)}
+/* telefonda çevrilen yaprağın arkası: şablondaki açık zeytin sırt */
+.arka{background:#a1984a;pointer-events:none}
+.arka>:not(i){display:none!important}
+.arka::after{content:'';position:absolute;left:7%;bottom:6%;width:26%;aspect-ratio:1;background:url(papatya.webp) left bottom/contain no-repeat}
+.stf__parent{margin:0}
+</style></head><body>
+<main id="masa" aria-label="Davetiye"></main>
+<nav aria-label="Sayfalar">
+<button id="geri" aria-label="Önceki sayfa"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+<output id="durum">Açmak için kapağa dokunun</output>
+<button id="ileri" aria-label="Sonraki sayfa"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+</nav>
+<template id="sayfalar">
+<section class="s kapak"><i></i><img class="cicek" src="yk1.webp" alt="" fetchpriority="high">
+ <img class="kalp" src="kalp.webp" alt=""><img class="gulen" src="gulen.webp" alt="">
+ <img class="cift" src="cift.webp" alt="Çocukluk hâlleriyle damat diz çökmüş, geline papatya buketi uzatıyor">
+ <h1 class="y">BU TARİHİ <em>bize</em> AYIRIN</h1>
+ <p class="y ad">DAMLA &amp; EYÜP</p><b class="y d">22.05.2027</b><img class="yuzuk" src="yuzuk.webp" alt=""></section>
+<section class="s davet"><i></i><img class="cicek" src="ust.webp" alt="">
+ <em class="y ust">evleniyoruz</em><h2 class="y">DAMLA &amp; EYÜP</h2>
+ <p class="soz">Dün çocuktuk, şimdi bir yuva kuruyoruz. En mutlu günümüzde, düğünümüzde ailelerimizle birlikte sizi bekliyoruz.</p>
+ <div class="aile"><div><b>BİLGEN &amp;<br>SEDAT</b><span class="k">Özdoğan</span></div><div><b>FATMA &amp;<br>SÜLEYMAN SIRRI</b><span class="k">Afacan</span></div></div>
+ <div class="bilgi c"><p>Cumartesi, 22 Mayıs<br>Saat 19.00<br>Wedding Panorama Park Teras</p><b class="d">20<br>27</b></div>
+ <a class="yol" href="https://www.google.com/maps/dir/?api=1&amp;destination=Wedding+Panorama+Park%2C+Suna+Kan+Bulvar%C4%B1+37%2FA%2C+%C3%87ukurova%2C+Adana" target="_blank" rel="noopener"><span>Suna Kan Bulvarı No: 37/A<br>Kurttepe, Çukurova, Adana</span><span class="dugme">Yol tarifi al</span></a></section>
+<section class="s ikram"><i></i><img class="cicek" src="kapak2.webp" alt="">
+ <h2 class="y">İKRAMLAR</h2>
+ <div class="liste"><em>zengin ordövr tabağı</em>
+ <p>Zeytinyağlı biber dolması, humus, haydari, pembe sultan, havuç tarator, muammara, Ezine peyniri, domates, salatalık</p>
+ <p>Paçanga böreği<br>Limon soslu havuç mimoza<br>Cips çeşitleri</p>
+ <p>Mevsim meyvesi<br>Limitsiz su ve meşrubat</p>
+ <p>Düğün pastası</p></div></section>
+<section class="s son"><i></i><img class="cicek" src="kapak1.webp" alt="">
+ <em>sizi aramızda<br>görmek dileğiyle</em><p class="y ad">DAMLA &amp; EYÜP</p><b class="y d">22.05.2027</b>
+ <a class="katil" href="https://docs.google.com/forms/d/e/1FAIpQLSfchXTeA0GGS9EpnzeaQVh6FANFFoxZRZ17yLqGIEJX7NyuEQ/viewform" target="_blank" rel="noopener"><span>Bizimle olacak mısınız?</span><span class="dugme">Katılım formu</span></a></section>
+</template>
+<script src="page-flip.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),masa=$('masa'),yavas=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let pf,sayfa=0,olcu='';
+function kur(){
+  const W=masa.clientWidth,H=masa.clientHeight-22,cift=W/H>1.15;
+  const w=Math.floor(Math.min((W-(cift?40:18))/(cift?2:1),H/1.4,720)),h=Math.round(w*1.4);
+  if(w<80||olcu===w+'|'+cift)return; // çerçevenin ölçüsü daha gelmediyse gözlemci yeniden çağırır
+  olcu=w+'|'+cift;
+  pf?.destroy();
+  document.documentElement.style.setProperty('--u',w/100+'px');
+  const kutu=document.createElement('div'),kitap=document.createElement('div');
+  kutu.style.width=w*(cift?2:1)+'px';kutu.append(kitap);kitap.append($('sayfalar').content.cloneNode(true));masa.replaceChildren(kutu);
+  pf=new St.PageFlip(kitap,{width:w,height:h,size:'fixed',usePortrait:!cift,showCover:cift,startPage:sayfa,flippingTime:yavas?650:950,maxShadowOpacity:.45,mobileScrollSupport:false,swipeDistance:18,clickEventForward:true,showPageCorners:false});
+  pf.loadFromHTML(kitap.querySelectorAll('.s'));
+  if(!cift)new MutationObserver(m=>{for(const x of m)for(const e of x.addedNodes)e.classList?.contains('s')&&e.classList.add('arka')}).observe(kitap,{childList:true,subtree:true});
+  // kapalı kitap ortada dursun, açılınca yerine kaysın
+  const orta=()=>{const n=pf.getPageCount(),i=pf.getCurrentPageIndex();kutu.style.transition='transform .6s';kutu.style.transform=cift?`translateX(${i===0?-w/2:i>=n-1?w/2:0}px)`:''};
+  const yaz=()=>{sayfa=pf.getCurrentPageIndex();const n=pf.getPageCount(),son=sayfa>=n-1;$('geri').disabled=!sayfa;$('ileri').disabled=son;$('durum').textContent=H<330?'Büyük görmek için telefonu dik tutun':!sayfa?'Açmak için kapağa dokunun':cift&&!son?`${sayfa+1}–${sayfa+2} / ${n}`:`${sayfa+1} / ${n}`;orta()};
+  pf.on('flip',yaz);yaz();
+}
+// Kütüphane 250 ms'den kısa dokunuşu yutuyor: parmağı burada karşılıyoruz.
+// Dokunuş tarayıcının ürettiği tıklamayla, kaydırma doğrudan sayfa çevirerek çalışır.
+let bas=null;
+masa.addEventListener('touchstart',e=>{e.stopPropagation();bas=e.touches.length===1?{x:e.touches[0].clientX,y:e.touches[0].clientY}:null},{capture:true,passive:true});
+masa.addEventListener('touchmove',e=>{if(!bas)return;const dx=e.touches[0].clientX-bas.x,dy=e.touches[0].clientY-bas.y;if(Math.abs(dx)>24&&Math.abs(dx)>Math.abs(dy)*1.3){bas=null;dx<0?pf.flipNext():pf.flipPrev()}},{passive:true});
+kur();
+let z;new ResizeObserver(()=>{clearTimeout(z);z=setTimeout(kur,pf?180:0)}).observe(masa);
+$('ileri').onclick=()=>pf?.flipNext();$('geri').onclick=()=>pf?.flipPrev();
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')pf?.flipNext();if(e.key==='ArrowLeft')pf?.flipPrev()});
+window.kitap=()=>pf;
+}
+</script></body></html>

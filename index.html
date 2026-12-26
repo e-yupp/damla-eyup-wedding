@@ -38,7 +38,7 @@ em{font-family:El,"Snell Roundhand",cursive;font-style:normal;letter-spacing:0;l
 /* kapak */
 .kapak h1{top:calc(var(--u)*10.8);font-size:calc(var(--u)*8);white-space:nowrap}
 .kapak h1 em{font-size:.95em;margin:0 .22em 0 .06em}
-.kapak .balim{--b:calc(var(--u)*12.6);position:absolute;left:calc(var(--u)*8.2);top:calc(var(--u)*2.75);width:var(--b);height:calc(var(--b)*0.7937);background:url(balim-yuru.webp) 0 0/1600% 100% no-repeat;filter:drop-shadow(0 calc(var(--u)*.3) calc(var(--u)*.3) rgb(20 21 8/.4))}
+.kapak .balim{--b:calc(var(--u)*13.7025);position:absolute;left:calc(var(--u)*7.65);top:calc(var(--u)*2.75);width:var(--b);height:calc(var(--b)*.7299);background:url(balim-yurur.webp) 0 0/1600% 100% no-repeat;filter:drop-shadow(0 calc(var(--u)*.3) calc(var(--u)*.3) rgb(20 21 8/.4))}
 .yuru .kapak .balim{animation:git 5.7s linear .7s both,adim .95s steps(16) .7s 6}
 @keyframes git{to{transform:translateX(calc(var(--u)*15.3))}}
 @keyframes adim{to{background-position:calc(var(--b)*-16) 0}}
@@ -49,6 +49,13 @@ em{font-family:El,"Snell Roundhand",cursive;font-style:normal;letter-spacing:0;l
 .kapak .ad{top:calc(var(--u)*101.8);font-size:calc(var(--u)*9.4)}
 .kapak .d{top:calc(var(--u)*113.2);font-size:calc(var(--u)*5.6);letter-spacing:.06em}
 .kapak .yuzuk{left:calc(var(--u)*46.2);top:calc(var(--u)*120);width:calc(var(--u)*7.4)}
+/* köşe kıvrımı: arkada sayfa olduğunu gösterir */
+.kivrim{right:0;bottom:0;width:calc(var(--u)*21);height:calc(var(--u)*21);overflow:visible;transform-origin:100% 100%;transform:scale(.72);cursor:pointer;animation:kivril 4.4s ease-in-out 1.4s infinite}
+.davet .kivrim{width:calc(var(--u)*14);height:calc(var(--u)*14)}
+.genis .davet .kivrim{display:none}
+@keyframes kivril{0%,50%,100%{transform:scale(.72)}68%{transform:scale(1.14)}78%{transform:scale(1.04)}86%{transform:scale(1.1)}}
+.cevir{right:calc(var(--u)*24);bottom:calc(var(--u)*3.4);padding:calc(var(--u)*.9) calc(var(--u)*2.6) calc(var(--u)*1.1);background:#fde6d3;color:#3a3b1e;border-radius:calc(var(--u)*1);outline:calc(var(--u)*.4) solid #ac2626;font:400 calc(var(--u)*5.2)/1.15 El,"Snell Roundhand",cursive;white-space:nowrap;transform:rotate(-3deg);cursor:pointer;box-shadow:0 calc(var(--u)*.6) calc(var(--u)*.9) rgb(20 21 8/.45)}
+@media(prefers-reduced-motion:reduce){.kivrim{animation-iteration-count:3}}
 /* davet */
 .davet .cicek{transform:translateY(calc(var(--u)*-2.4));clip-path:inset(0 0 40% 0)}
 .davet .ust{top:calc(var(--u)*24.6);font-size:calc(var(--u)*8.4)}
@@ -99,13 +106,26 @@ nav output{min-width:164px;text-align:center;font-size:16px}
  <img class="cift" src="cift.webp" alt="Çocukluk hâlleriyle damat diz çökmüş, geline papatya buketi uzatıyor">
  <h1 class="y">BU TARİHİ <em>bize</em> AYIRIN</h1>
  <div class="balim" role="img" aria-label="Kedimiz Balım yazının üstünde yürüyor"></div>
- <p class="y ad">DAMLA &amp; EYÜP</p><b class="y d">22.05.2027</b><img class="yuzuk" src="yuzuk.webp" alt=""></section>
+ <p class="y ad">DAMLA &amp; EYÜP</p><b class="y d">22.05.2027</b><img class="yuzuk" src="yuzuk.webp" alt="">
+ <p class="cevir">sayfayı çevirin</p><svg class="kivrim" viewBox="0 0 100 100" aria-hidden="true"><defs>
+ <linearGradient id="ka" gradientUnits="userSpaceOnUse" x1="50" y1="50" x2="92" y2="92"><stop stop-color="#23240f"/><stop offset=".45" stop-color="#4b4d2f"/><stop offset="1" stop-color="#6d6f49"/></linearGradient>
+ <linearGradient id="kb" gradientUnits="userSpaceOnUse" x1="27" y1="27" x2="55" y2="55"><stop stop-color="#b9b064"/><stop offset=".42" stop-color="#a1984a"/><stop offset=".72" stop-color="#d6cf90"/><stop offset="1" stop-color="#7d7535"/></linearGradient>
+ <filter id="kc" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+ <path d="M0 100Q26 84 24 24Q84 26 100 0L100 100Z" fill="#141508" opacity=".5" filter="url(#kc)" transform="translate(-3 -1)"/>
+ <path d="M0 100Q34 74 54 54Q74 34 100 0V100Z" fill="url(#ka)"/>
+ <path d="M0 100Q30 82 27 27Q82 30 100 0Q80 40 60 60Q40 80 0 100Z" fill="url(#kb)"/></svg></section>
 <section class="s davet"><i></i><img class="cicek" src="ust.webp" alt="">
  <em class="y ust">evleniyoruz</em><h2 class="y">DAMLA &amp; EYÜP</h2>
  <p class="soz">Mutluluğumuzu sizinle paylaşmak bizim için çok kıymetli. Bu güzel günde sizi de yanımızda görmek isteriz.</p>
  <div class="aile"><div><b>BİLGEN &amp;<br>SEDAT<br>ÖZDOĞAN</b></div><div><b>FATMA &amp;<br>SÜLEYMAN SIRRI<br>AFACAN</b></div></div>
  <div class="bilgi c"><p>Cumartesi, 22 Mayıs<br>Saat 19.00<br>Wedding Panorama Park Teras</p><b class="d">20<br>27</b></div>
- <a class="yol" href="https://www.google.com/maps/dir/?api=1&amp;destination=Wedding+Panorama+Park%2C+Suna+Kan+Bulvar%C4%B1+37%2FA%2C+%C3%87ukurova%2C+Adana" target="_blank" rel="noopener"><span>Suna Kan Bulvarı No: 37/A<br>Kurttepe, Çukurova, Adana</span><span class="dugme">Yol tarifi al</span></a></section>
+ <a class="yol" href="https://www.google.com/maps/dir/?api=1&amp;destination=Wedding+Panorama+Park%2C+Suna+Kan+Bulvar%C4%B1+37%2FA%2C+%C3%87ukurova%2C+Adana" target="_blank" rel="noopener"><span>Suna Kan Bulvarı No: 37/A<br>Kurttepe, Çukurova, Adana</span><span class="dugme">Yol tarifi al</span></a><svg class="kivrim" viewBox="0 0 100 100" aria-hidden="true"><defs>
+ <linearGradient id="da" gradientUnits="userSpaceOnUse" x1="50" y1="50" x2="92" y2="92"><stop stop-color="#23240f"/><stop offset=".45" stop-color="#4b4d2f"/><stop offset="1" stop-color="#6d6f49"/></linearGradient>
+ <linearGradient id="db" gradientUnits="userSpaceOnUse" x1="27" y1="27" x2="55" y2="55"><stop stop-color="#b9b064"/><stop offset=".42" stop-color="#a1984a"/><stop offset=".72" stop-color="#d6cf90"/><stop offset="1" stop-color="#7d7535"/></linearGradient>
+ <filter id="dc" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+ <path d="M0 100Q26 84 24 24Q84 26 100 0L100 100Z" fill="#141508" opacity=".5" filter="url(#dc)" transform="translate(-3 -1)"/>
+ <path d="M0 100Q34 74 54 54Q74 34 100 0V100Z" fill="url(#da)"/>
+ <path d="M0 100Q30 82 27 27Q82 30 100 0Q80 40 60 60Q40 80 0 100Z" fill="url(#db)"/></svg></section>
 <section class="s son"><i></i><img class="cicek" src="kapak1.webp" alt="">
  <em>sizi aramızda<br>görmek dileğiyle</em><p class="y ad">DAMLA &amp; EYÜP</p><b class="y d">22.05.2027</b>
  <a class="katil" href="https://docs.google.com/forms/d/e/1FAIpQLSfchXTeA0GGS9EpnzeaQVh6FANFFoxZRZ17yLqGIEJX7NyuEQ/viewform" target="_blank" rel="noopener"><span>Bizimle olacak mısınız?</span><span class="dugme">Katılım formu</span></a>
@@ -114,7 +134,7 @@ nav output{min-width:164px;text-align:center;font-size:16px}
 <script src="page-flip.js"></script>
 <script>
 {
-{const r=new Image;r.onload=()=>document.documentElement.classList.add('yuru');r.src='balim-yuru.webp'}
+{const r=new Image;r.onload=()=>document.documentElement.classList.add('yuru');r.src='balim-yurur.webp'}
 const $=i=>document.getElementById(i),masa=$('masa'),yavas=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let pf,sayfa=0,olcu='';
 function kur(){
@@ -123,6 +143,7 @@ function kur(){
   if(w<80||olcu===w+'|'+cift)return; // çerçevenin ölçüsü daha gelmediyse gözlemci yeniden çağırır
   olcu=w+'|'+cift;
   pf?.destroy();
+  document.documentElement.classList.toggle('genis',cift);
   document.documentElement.style.setProperty('--u',w/100+'px');
   const kutu=document.createElement('div'),kitap=document.createElement('div');
   kutu.style.width=w*(cift?2:1)+'px';kutu.append(kitap);kitap.append($('sayfalar').content.cloneNode(true));masa.replaceChildren(kutu);

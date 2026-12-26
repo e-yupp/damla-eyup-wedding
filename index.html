@@ -37,8 +37,11 @@ em{font-family:El,"Snell Roundhand",cursive;font-style:normal;letter-spacing:0;l
 .c{border:solid var(--dal);border-width:max(1px,calc(var(--u)*.4)) 0}
 /* kapak */
 .kapak h1{top:calc(var(--u)*10.8);font-size:calc(var(--u)*8);white-space:nowrap}
-.kapak h1 em{display:inline-block;font-size:1.15em;line-height:.8;margin:0 .2em 0 .06em;transform:rotate(-5deg)}
-.kapak .balim{left:calc(var(--u)*51.7);top:calc(var(--u)*4.6);width:calc(var(--u)*9.8);transform:rotate(0deg);filter:drop-shadow(0 calc(var(--u)*.4) calc(var(--u)*.4) rgb(20 21 8/.45))}
+.kapak h1 em{font-size:.95em;margin:0 .22em 0 .06em}
+.kapak .balim{--b:calc(var(--u)*12.6);position:absolute;left:calc(var(--u)*8.2);top:calc(var(--u)*2.75);width:var(--b);height:calc(var(--b)*0.7937);background:url(balim-yuru.webp) 0 0/1600% 100% no-repeat;filter:drop-shadow(0 calc(var(--u)*.3) calc(var(--u)*.3) rgb(20 21 8/.4))}
+.yuru .kapak .balim{animation:git 5.7s linear .7s both,adim .95s steps(16) .7s 6}
+@keyframes git{to{transform:translateX(calc(var(--u)*15.3))}}
+@keyframes adim{to{background-position:calc(var(--b)*-16) 0}}
 .kapak .cicek{transform:translateY(calc(var(--u)*13.4))}
 .kapak .cift{left:calc(var(--u)*9.5);top:calc(var(--u)*22.7);width:calc(var(--u)*81);filter:drop-shadow(0 calc(var(--u)*.7) calc(var(--u)*.7) rgb(20 21 8/.45))}
 .kapak .kalp{left:calc(var(--u)*27.5);top:calc(var(--u)*23.4);width:calc(var(--u)*5.8)}
@@ -95,7 +98,7 @@ nav output{min-width:164px;text-align:center;font-size:16px}
  <img class="kalp" src="kalp.webp" alt=""><img class="gulen" src="gulen.webp" alt="">
  <img class="cift" src="cift.webp" alt="Çocukluk hâlleriyle damat diz çökmüş, geline papatya buketi uzatıyor">
  <h1 class="y">BU TARİHİ <em>bize</em> AYIRIN</h1>
- <img class="balim" src="balim-bize.webp" alt="Kedimiz Balım, yazının üstünden bakıyor">
+ <div class="balim" role="img" aria-label="Kedimiz Balım yazının üstünde yürüyor"></div>
  <p class="y ad">DAMLA &amp; EYÜP</p><b class="y d">22.05.2027</b><img class="yuzuk" src="yuzuk.webp" alt=""></section>
 <section class="s davet"><i></i><img class="cicek" src="ust.webp" alt="">
  <em class="y ust">evleniyoruz</em><h2 class="y">DAMLA &amp; EYÜP</h2>
@@ -111,6 +114,7 @@ nav output{min-width:164px;text-align:center;font-size:16px}
 <script src="page-flip.js"></script>
 <script>
 {
+{const r=new Image;r.onload=()=>document.documentElement.classList.add('yuru');r.src='balim-yuru.webp'}
 const $=i=>document.getElementById(i),masa=$('masa'),yavas=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let pf,sayfa=0,olcu='';
 function kur(){
